@@ -1,0 +1,11 @@
+# planning notes and AI prompts
+Plan/
+
+# test output and build files
+tests/out/
+__pycache__/
+*.pyc
+extension/schemas/gschemas.compiled
+
+# source copy of the ringtone (the extension uses extension/sounds/alarm.ogg)
+/xomxomski-alarm-ringtone-595811.mp3

@@ -1,0 +1,10 @@
+{
+  "uuid": "todo-fedora@local",
+  "name": "Todo Fedora",
+  "description": "A light daily task list in the top bar with progress, reminders and an MCP server so AI assistants can manage tasks.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1,
+  "settings-schema": "org.gnome.shell.extensions.todo-fedora"
+}

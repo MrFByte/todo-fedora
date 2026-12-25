@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.todo-fedora" path="/org/gnome/shell/extensions/todo-fedora/">
+    <key name="open-shortcut" type="as">
+      <default>['&lt;Super&gt;&lt;Alt&gt;t']</default>
+      <summary>Open the task list and start typing a new task</summary>
+    </key>
+  </schema>
+</schemalist>
